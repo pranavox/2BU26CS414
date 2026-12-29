@@ -1,0 +1,14 @@
+mkdir merge-exp
+cd merge-exp
+git init
+git checkout -B master
+echo "<p>WELCOME TO GIT PROJECT MANAGEMENT WITH GIT-III(A)DIV</p>" > index.html
+git add index.html
+git commit -m "First HTML code"
+git checkout -b feature-branch
+touch color.css
+git add color.css
+git commit -m "Feature-branch: create colouring CSS file"
+git checkout master
+git merge feature-branch --no-ff -m "Merge branch 'feature-branch' into master: Integrated CSS with html of master branch"
+git log --oneline --graph -n 3
